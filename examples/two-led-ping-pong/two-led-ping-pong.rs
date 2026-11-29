@@ -1,3 +1,6 @@
+// One Dollar Computer — https://onedollarcomputer.com
+// Examples & docs: https://odc.rs
+
 use odc::*;
 
 // Two LEDs take turns: the onboard LED (pin 19) and an external LED on

@@ -1,3 +1,6 @@
+// One Dollar Computer — https://onedollarcomputer.com
+// Examples & docs: https://odc.rs
+
 use odc::*;
 
 // The first program: blink the onboard LED (pin 19) once per second.

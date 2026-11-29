@@ -1,3 +1,6 @@
+// One Dollar Computer — https://onedollarcomputer.com
+// Examples & docs: https://odc.rs
+
 use odc::*;
 use odc::servo::*;
 

@@ -1,3 +1,6 @@
+// One Dollar Computer — https://onedollarcomputer.com
+// Examples & docs: https://odc.rs
+
 use odc::*;
 
 // Morse code for SOS: three dots, three dashes, three dots.

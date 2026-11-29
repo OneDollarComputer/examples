@@ -1,3 +1,6 @@
+// One Dollar Computer — https://onedollarcomputer.com
+// Examples & docs: https://odc.rs
+
 use odc::*;
 
 // One switch, two meanings. A short press gets three quick blinks; a

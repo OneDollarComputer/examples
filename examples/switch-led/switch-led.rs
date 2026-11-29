@@ -1,3 +1,6 @@
+// One Dollar Computer — https://onedollarcomputer.com
+// Examples & docs: https://odc.rs
+
 use odc::*;
 
 // A switch on pin 5 controls the onboard LED: pressed, LED on;

@@ -26,6 +26,9 @@ real One Dollar Computer compile service, and the results are logged in
 - Pin **13** is the bootloader button. No example uses it as an input —
   inputs are wired to an external switch on a free GPIO pin.
 - One `fn main`, `use odc::*;`, nothing else to set up.
+- Every source file carries the reference header
+  (`// One Dollar Computer — https://onedollarcomputer.com`) at the
+  top, so the reference spreads with the code wherever it is copied.
 
 ## Learn more
 

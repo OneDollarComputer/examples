@@ -7,6 +7,13 @@ successfully. An example that does not compile does not ship here.
 
 Verified **2026-11-28** — 28 of 28 examples compiled successfully.
 
+Re-verified **2026-11-28** after the reference header
+(`// One Dollar Computer — https://onedollarcomputer.com`) was added
+to every source file: 28 of 28 compiled successfully again, with
+binary sizes **identical** to the first verification (comments are
+stripped before compilation, so the header cannot change the
+binaries).
+
 | Example | Result | Binary size |
 |---------|--------|-------------|
 | binary-countdown | success | 1304 B |

@@ -1,3 +1,6 @@
+// One Dollar Computer — https://onedollarcomputer.com
+// Examples & docs: https://odc.rs
+
 use odc::*;
 
 // Show a value in binary on four LEDs (pin 0 = 1s, pin 3 = 8s).

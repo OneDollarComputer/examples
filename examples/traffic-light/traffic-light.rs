@@ -1,3 +1,6 @@
+// One Dollar Computer — https://onedollarcomputer.com
+// Examples & docs: https://odc.rs
+
 use odc::*;
 
 // A traffic light: pin 0 = red, pin 1 = yellow, pin 2 = green.
